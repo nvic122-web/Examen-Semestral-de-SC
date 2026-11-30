@@ -31,7 +31,12 @@ body {
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
+/* Biome map */
+.biome-map {
+  max-width: 100%;
+  width: 800px;   /* change to the size you want */
+  height: auto;
+}
 /* Quote blocks */
 .quote {
   display: flex;
@@ -120,4 +125,32 @@ footer { margin-top: 30px; padding-top: 10px; border-top: 1px solid var(--rule);
 @media (max-width: 760px) {
   body { padding: 6px 12px 30px; }
   .infobox, .toc, .quote.right { float: none; width: 100%; max-width: none; margin: 12px 0; }
+}
+/* Biome map */
+.biome-map {
+  display: block;
+  max-width: 100%;
+  width: 800px;   /* change to the size you want */
+  height: auto;
+  cursor: zoom-in;
+}
+
+/* Lightbox (CSS only) */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, .85);
+  cursor: zoom-out;
+  overflow: auto;
+}
+.lightbox:target { display: flex; }
+.lightbox img {
+  max-width: 95vw;
+  max-height: 95vh;
+  width: auto;
+  height: auto;
 }
