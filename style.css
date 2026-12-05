@@ -154,3 +154,14 @@ footer { margin-top: 30px; padding-top: 10px; border-top: 1px solid var(--rule);
   width: auto;
   height: auto;
 }
+/* Embedded videos */
+.video {
+  max-width: 640px;
+  margin: 10px 0 18px;
+}
+.video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
