@@ -114,8 +114,19 @@ a:hover { text-decoration: underline; }
 }
 .article h3 { font-size: 18px; margin: 16px 0 6px; }
 .article p { margin: 0 0 10px; }
-.article table { border-collapse: collapse; margin: 10px 0 16px; width: 100%; font-size: 13px; }
-.article th, .article td { border: 1px solid var(--rule); padding: 5px 8px; text-align: left; }
+.article table {
+  border-collapse: collapse;
+  margin: 10px 0 16px;
+  width: 100%;
+  font-size: 13px;
+  table-layout: fixed;          /* columns keep their set widths instead of growing with the text */
+}
+.article th, .article td {
+  border: 1px solid var(--rule);
+  padding: 5px 8px;
+  text-align: left;
+  overflow-wrap: anywhere;      /* long words/text wrap onto the next line */
+}
 .article th { background: var(--panel); }
 .table-wrap { overflow-x: auto; }
 .clear { clear: both; }
